@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Cache
+cache/
+*.png
+*.jpg
+*.ico
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OneDrive
+._Sync*/
+
+# pkgview_source (VB source, not needed)
+pkgview_source/
